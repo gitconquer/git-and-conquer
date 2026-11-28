@@ -493,6 +493,41 @@ canvas:active {
   filter: brightness(1.08);
 }
 
+/* Showcase Repo Grid (Import Overlay) */
+.cc-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  align-content: start;
+  gap: 10px;
+  max-height: 280px;
+  max-height: min(280px, 42dvh);
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid rgba(129, 194, 255, 0.18);
+  border-radius: 10px;
+  background: rgba(7, 13, 24, 0.55);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(129, 194, 255, 0.38) transparent;
+}
+.cc-showcase-grid > button {
+  min-width: 0;
+  width: 100%;
+}
+.cc-showcase-grid::-webkit-scrollbar {
+  width: 6px;
+}
+.cc-showcase-grid::-webkit-scrollbar-thumb {
+  background: rgba(129, 194, 255, 0.35);
+  border-radius: 3px;
+}
+.cc-showcase-grid::-webkit-scrollbar-thumb:hover {
+  background: rgba(129, 194, 255, 0.55);
+}
+
 /* Tablet Layout (641px - 1024px) */
 @media (max-width: 1024px) and (min-width: 641px) {
   #leaderboard-header {
@@ -713,5 +748,13 @@ canvas:active {
   }
   #leaderboard-list {
     padding: 6px 12px 12px;
+  }
+
+  .cc-showcase-grid {
+    grid-template-columns: 1fr;
+    max-height: 240px;
+    max-height: min(240px, 38dvh);
+    gap: 8px;
+    padding: 6px;
   }
 }

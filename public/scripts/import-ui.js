@@ -277,6 +277,8 @@
     head.style.display = "flex";
     head.style.alignItems = "center";
     head.style.gap = "8px";
+    head.style.minWidth = "0";
+    head.style.width = "100%";
 
     const avatar = document.createElement("img");
     avatar.src =
@@ -436,10 +438,7 @@
         );
 
         const grid = document.createElement("div");
-        grid.style.display = "grid";
-        grid.style.gridTemplateColumns = "repeat(auto-fill, minmax(190px, 1fr))";
-        grid.style.gap = "10px";
-        grid.style.marginBottom = "12px";
+        grid.className = "cc-showcase-grid";
 
         index.repos.forEach((entry) => {
           const card = buildShowcaseCard(entry, playDemo);
